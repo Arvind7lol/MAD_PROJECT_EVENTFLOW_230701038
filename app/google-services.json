@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "583015332330",
+    "project_id": "eventflow-1123d",
+    "storage_bucket": "eventflow-1123d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583015332330:android:b94c0973daba1c4b265a93",
+        "android_client_info": {
+          "package_name": "com.example.eventflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKlycedEbCs766ys95cCp8qD_ZUJrdmKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
